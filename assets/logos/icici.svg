@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 92" role="img" aria-label="ICICI Bank">
+  <rect x="10" y="17" width="58" height="58" rx="11" fill="#F58220"/>
+  <circle cx="39" cy="34" r="5.4" fill="#fff"/>
+  <rect x="33.6" y="43" width="10.8" height="25" rx="3" fill="#fff"/>
+  <text x="84" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="31" fill="#F58220">ICICI</text>
+  <text x="85" y="74" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#9B1C47">Bank</text>
+</svg>

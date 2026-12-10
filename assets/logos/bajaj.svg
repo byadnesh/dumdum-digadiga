@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 92" role="img" aria-label="Bajaj Finserv">
+  <rect x="10" y="16" width="60" height="60" rx="13" fill="#004A8F"/>
+  <text x="40" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="40" fill="#fff">B</text>
+  <text x="84" y="44" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="28" fill="#004A8F">Bajaj</text>
+  <text x="85" y="73" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#2EA3DB">Finserv</text>
+</svg>

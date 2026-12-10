@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 92" role="img" aria-label="State Bank of India">
+  <g>
+    <circle cx="46" cy="46" r="34" fill="#22559B"/>
+    <circle cx="46" cy="46" r="22" fill="#fff"/>
+    <circle cx="46" cy="41" r="7.5" fill="#22559B"/>
+    <rect x="42" y="45" width="8" height="21" fill="#22559B"/>
+  </g>
+  <text x="92" y="44" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="27" letter-spacing="1" fill="#22559B">SBI</text>
+  <text x="92" y="70" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#4a4a4a">State Bank of India</text>
+</svg>
